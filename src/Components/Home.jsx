@@ -9,7 +9,7 @@ function Home() {
             <div className="hom">
                 <div className="home_content">
                     <div className="home_text">
-                        <h3>WELCOME TO THE. AY STORE</h3>
+                        <h3>WELCOME TO THE. TRENDORA STORE</h3>
 
                         <h1>
                             STYLE THAT <br />

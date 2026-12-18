@@ -12,7 +12,7 @@ navigate(`/products?search=${v}`)
     return (
         <>
             <nav className="main">
-                <div className='mainh1'>THE. AY STORE </div>
+                <div className='mainh1'>THE. TRENDORA STORE </div>
                 <ul className='main_tags'>
                     <li className='main_link'><Link to="/home">Home</Link></li>
                     <li className='main_link'><Link to="/about">About</Link></li>

@@ -4,7 +4,7 @@ function Footer(){
        <footer className="footer">
         <div className="footer_main">
             <div className="footer_col">
-                <h2>THE SOULED STORE</h2>
+                <h2>THE TRENDORA STORE</h2>
                 <p>
                     Your one-stop destination for trendy fashion
                     </p>
@@ -48,7 +48,7 @@ function Footer(){
             </div>
         </div>
          <div className="footer_bottom">
-            <p>© 2026 The Souled Store. All Rights Reserved.</p>
+            <p>© 2026 The Trendora Store. All Rights Reserved.</p>
             <p>Made with ❤️ for Fashion Lovers</p>
         </div>
        </footer>

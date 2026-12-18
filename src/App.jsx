@@ -27,7 +27,8 @@ function App() {
       <BrowserRouter>
         <Router />
         <Routes>
-          <Route path="/" element={<Navigate to="/home" replace />} />
+          {/* <Route path="/" element={<Navigate to="/home" replace />} /> */}
+           <Route path="/" element={<Home/>} />
           <Route path="/home" element=
             {<>
               <Home />

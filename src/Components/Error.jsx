@@ -3,9 +3,9 @@ function Error(){
     const navigate=useNavigate();
     return(
         <>
-        <div>
-            <h1>404 page not found</h1>
-            <button onClick={()=>{navigate("/home")}}>back</button>
+        <div className="error_main">
+            <h1 className="error_h1">404 page not found</h1>
+            <button className="error_bt" onClick={()=>{navigate("/home")}}>back</button>
         </div>
         </>
     )

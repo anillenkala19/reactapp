@@ -3,11 +3,11 @@ function About(){
         <>
         <div className="about_main">
          <div className="about_content">
-                <h1>ABOUT <span>THE.AY STORE</span></h1>
+                <h1>ABOUT <span>THE.TRENDORA</span></h1>
                 <h2>Your Style, Your Choice.</h2>
 
                 <p>
-                    Welcome to THE.AY STORE! Your one-stop destination
+                    Welcome to THE.TRENDORA! Your one-stop destination
                     for trendy fashion and everyday style.
                     We bring you stylish shirts, T-shirts, sarees,
                     watches, pants and more at affordable prices.

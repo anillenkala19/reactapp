@@ -22,7 +22,7 @@ function Contact(){
 
                     <div className="contact_card">
                         <h2>Email Address</h2>
-                        <p>support@aystore.com</p>
+                        <p>support@trendorastore.com</p>
                     </div>
 
                     <div className="contact_card">
@@ -36,10 +36,10 @@ function Contact(){
                 <div className="contact_about">
                     <h2>We're Here For You!</h2>
                     <p>
-                        At AY STORE, customer satisfaction is our priority.
+                        At TRENDORA STORE, customer satisfaction is our priority.
                         Whether you have questions about our products,
                         orders, or services, we're always ready to help.
-                        Thank you for choosing AY STORE!
+                        Thank you for choosing TRENDORA STORE!
                     </p>
                 </div>
 
